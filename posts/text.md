@@ -1,4 +1,4 @@
-这是lof上其他老师翻译的[最终时刻](https://binghongcha85452.lofter.com/post/7bc1ff69_34d3e06de?incantation=rzP91oDZwGy5)这篇文的原作者在推上发过的[作者创作笔记](https://fusetter.com/tw/HdBzy7yh)
+这是lof上其他老师翻译的[最终时刻](https://binghongcha85452.lofter.com/post/7bc1ff69_34d3e06de?incantation=rzP91oDZwGy5)这篇文的原作者在X上发过的[作者创作笔记](https://fusetter.com/tw/HdBzy7yh)
 不过现在好像被设置为了非公开。
 总之如果有看过这篇文，对作者笔记感兴趣的可以看一下。
 
