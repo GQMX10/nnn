@@ -10,11 +10,5 @@ window.POSTS = [
     date: "2026-12-04",
     desc: "",
     slug: "wanlei"
-  },
-   {
-    title: "文本",
-    date: "2026-12-05",
-    desc: "",
-    slug: "text"
   }
 ];
